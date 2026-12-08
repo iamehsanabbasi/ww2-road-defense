@@ -8,7 +8,7 @@ permalink: /privacy
 Last updated: 8 December 2026
 
 This policy explains what information the Android game **WW2 Road Defense: TD** ("the game", package
-`com.iamehsanabbasi.towerdefense`) collects, and why. The game is made by DEVELOPER_NAME ("we", "us").
+`com.iamehsanabbasi.towerdefense`) collects, and why. The game is made by Ehsan Abbasi ("we", "us").
 
 ## Summary
 
@@ -85,4 +85,4 @@ If this policy changes, the new version will be posted on this page with a new d
 
 ## Contact
 
-If you have any questions about this policy, contact DEVELOPER_NAME at CONTACT_EMAIL.
+If you have any questions about this policy, contact Ehsan Abbasi at [ai.in.out.channel@gmail.com](mailto:ai.in.out.channel@gmail.com).
